@@ -1,0 +1,20 @@
+{
+ "name": {
+  "en-US": "Gas Tracker — ETH Gas & Bitcoin Fees"
+ },
+ "summary": {
+  "en-US": "Ethereum gas price in gwei on your toolbar badge, Bitcoin mempool fees, Base / Arbitrum / BNB Chain / Polygon gas, transaction cost in USD and a low-gas alert."
+ },
+ "description": {
+  "en-US": "Know when it is cheap to send a transaction — without opening a block explorer.\n\n• Ethereum gas price (gwei) on the toolbar badge, refreshed every minute\n• Slow / standard / fast levels from the last 10 blocks (base fee + priority tip)\n• Bitcoin mempool fees (sat/vB) from mempool.space\n• Base, Arbitrum, BNB Chain and Polygon gas prices\n• Estimated cost in USD of a simple transfer and a token swap on every network\n• Low-gas alert: a desktop notification when gas on your chosen network drops below your threshold (at most once per hour)\n• Pick which network is shown on the badge — ETH gas or BTC fees\n\nPrivacy: no account, no wallet connection, no tracking, no remote code. The only network requests are to public endpoints: publicnode.com RPC, mempool.space and Binance public prices.\n\nNo ads and no affiliate links. The popup links only to our own free Telegram price-alert bot and DCA calculator.\n\nFees are estimates; your wallet may suggest different values."
+ },
+ "categories": [
+  "alerts-updates"
+ ],
+ "homepage": {
+  "en-US": "https://crypto-dca-calculator.pages.dev/eth-gas-tracker/"
+ },
+ "support_url": {
+  "en-US": "https://github.com/kraiwen23/gas-tracker-extension/issues"
+ }
+}
