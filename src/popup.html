@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body{font:13px/1.4 system-ui,sans-serif;width:360px;margin:0;padding:12px;color:#1f2328}
+h1{font-size:14px;margin:0 0 6px}.big{font-size:24px;font-weight:700}.sub{color:#59636e;font-size:12px}
+table{width:100%;border-collapse:collapse;margin:8px 0}td,th{padding:3px 2px;text-align:right;font-size:12px}
+th{color:#59636e;font-weight:500}td:first-child,th:first-child{text-align:left}tr.sel td{font-weight:600}
+.row{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:6px 0;font-size:12px}
+input[type=number]{width:60px;padding:2px 4px;border:1px solid #d0d7de;border-radius:4px}
+a{color:#0969da}footer{border-top:1px solid #d0d7de;margin-top:8px;padding-top:6px;font-size:11px;color:#59636e}
+</style></head><body>
+<h1>Gas Tracker</h1>
+<div class="big" id="big">—</div><div class="sub" id="bigsub"></div>
+<table><thead><tr><th>Network</th><th>Slow</th><th>Std</th><th>Fast</th><th>Transfer</th><th>Swap</th></tr></thead><tbody id="rows"></tbody></table>
+<div class="row"><label>Badge: <select id="badge"></select></label><a href="#" id="ref">Refresh</a></div>
+<div class="row"><label><input type="checkbox" id="alertOn"> Notify when badge network ≤</label><span><input type="number" id="alertBelow" step="any" min="0"> <span id="unit">gwei</span></span></div>
+<div class="sub" id="upd"></div>
+<footer>Std = typical fee for confirmation in ~1–2 blocks (BTC: ~30 min). Transfer = 21k gas / BTC 140 vB, swap ≈ 150k gas. Data: public RPC (publicnode), mempool.space, Binance prices. No tracking.<br>
+<a href="https://t.me/crypto_price_alerts_777_bot?start=gasext" target="_blank">Price alerts in Telegram</a> ·
+<a href="https://crypto-dca-calculator.pages.dev/?ref=gas-ext" target="_blank">DCA calculator</a></footer>
+<script src="gas.js"></script><script src="popup.js"></script>
+</body></html>
